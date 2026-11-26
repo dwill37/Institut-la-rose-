@@ -8,8 +8,8 @@
   <meta name="keywords" content="institut de beauté Dakar, manucure pédicure Dakar, soins beauté Cité Cheikh Amar, institut de beauté homme Dakar, gainage ongles Dakar, soin du visage Dakar">
   <meta name="theme-color" content="#fbf4f2">
   <meta name="color-scheme" content="light">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://[VOTRE-DOMAINE]/">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://institut-la-rose.vercel.app/">
 
   <!-- Open Graph / réseaux sociaux -->
   <meta property="og:type" content="website">
@@ -17,15 +17,15 @@
   <meta property="og:site_name" content="Institut la Rose">
   <meta property="og:title" content="Institut la Rose | Institut de beauté à Dakar">
   <meta property="og:description" content="Manucure, pédicure, gainage et soins du visage à la Cité Cheikh Amar, pour elle et pour lui. 4,8/5 sur Google.">
-  <meta property="og:url" content="https://[VOTRE-DOMAINE]/">
-  <meta property="og:image" content="https://[VOTRE-DOMAINE]/images/og-image.png">
+  <meta property="og:url" content="https://institut-la-rose.vercel.app/">
+  <meta property="og:image" content="https://institut-la-rose.vercel.app/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Institut la Rose, institut de beauté à Dakar">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Institut la Rose | Institut de beauté à Dakar">
   <meta name="twitter:description" content="Manucure, pédicure, gainage et soins du visage à la Cité Cheikh Amar, pour elle et pour lui.">
-  <meta name="twitter:image" content="https://[VOTRE-DOMAINE]/images/og-image.png">
+  <meta name="twitter:image" content="https://institut-la-rose.vercel.app/images/og-image.png">
 
   <link rel="icon" href="images/logo-original.png" type="image/png">
   <link rel="apple-touch-icon" href="images/logo-original.png">
@@ -38,14 +38,13 @@
   {
     "@context": "https://schema.org",
     "@type": "BeautySalon",
-    "@id": "https://[VOTRE-DOMAINE]/#institut",
+    "@id": "https://institut-la-rose.vercel.app/#institut",
     "name": "Institut la Rose",
     "description": "Institut de beauté à Dakar, Cité Cheikh Amar : manucure, pédicure, gainage des ongles et soins de nettoyage du visage, pour femmes et hommes.",
-    "url": "https://[VOTRE-DOMAINE]/",
-    "image": "https://[VOTRE-DOMAINE]/images/og-image.png",
-    "logo": "https://[VOTRE-DOMAINE]/images/logo-original.png",
+    "url": "https://institut-la-rose.vercel.app/",
+    "image": "https://institut-la-rose.vercel.app/images/og-image.png",
+    "logo": "https://institut-la-rose.vercel.app/images/logo-original.png",
     "telephone": "+221787810900",
-    "priceRange": "[FOURCHETTE DE PRIX, ex. 5000-30000 XOF]",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Cité Cheikh Amar",
@@ -54,12 +53,9 @@
     },
     "hasMap": "https://www.google.com/maps/search/?api=1&query=PFJW%2BVQ%20Dakar",
     "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["[JOURS D'OUVERTURE, ex. Monday, Tuesday]"],
-        "opens": "[HEURE D'OUVERTURE, ex. 09:00]",
-        "closes": "19:00"
-      }
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "10:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "10:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday"], "opens": "13:00", "closes": "19:00" }
     ],
     "aggregateRating": {
       "@type": "AggregateRating",
@@ -67,7 +63,7 @@
       "bestRating": "5",
       "reviewCount": "10"
     },
-    "sameAs": ["https://www.instagram.com/[COMPTE_INSTAGRAM]/"],
+    "sameAs": ["https://www.instagram.com/institutlarose/"],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Nos soins",
@@ -165,7 +161,7 @@
         <dl class="facts reveal">
           <div><dt>4,8/5</dt><dd>Note Google, 10 avis</dd></div>
           <div><dt>Elle &amp; lui</dt><dd>Des soins pour tous</dd></div>
-          <div><dt>19h</dt><dd>Heure de fermeture</dd></div>
+          <div><dt>6j/7</dt><dd>Fermé le lundi</dd></div>
           <div><dt>Dakar</dt><dd>Cité Cheikh Amar</dd></div>
         </dl>
         <figure class="wide-media reveal">
@@ -347,7 +343,7 @@
               </div>
               <div>
                 <dt><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>Horaires</dt>
-                <dd>[JOURS D'OUVERTURE]<span class="muted">de [HEURE D'OUVERTURE] à 19h00</span></dd>
+                <dd>Mar, mer, jeu : 10h à 19h<span class="muted">Ven, sam : 10h à 20h<br>Dim : 13h à 19h<br>Lundi : fermé</span></dd>
               </div>
               <div>
                 <dt><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Téléphone</dt>
@@ -387,7 +383,7 @@
               Appeler
             </a>
           </div>
-          <a class="contact__insta" href="https://www.instagram.com/[COMPTE_INSTAGRAM]/" target="_blank" rel="noopener">
+          <a class="contact__insta" href="https://www.instagram.com/institutlarose/" target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#i-instagram-logo"></use></svg>
             Suivez-nous sur Instagram
           </a>
@@ -410,14 +406,14 @@
         </div>
         <div>
           <h2 class="footer__heading">Horaires</h2>
-          <p>[JOURS D'OUVERTURE]<br>de [HEURE D'OUVERTURE] à 19h00</p>
+          <p>Mar, mer, jeu : 10h à 19h<br>Ven, sam : 10h à 20h<br>Dim : 13h à 19h<br>Lundi : fermé</p>
         </div>
         <div>
           <h2 class="footer__heading">Contact</h2>
           <ul role="list">
             <li><a href="tel:+221787810900">+221 78 781 09 00</a></li>
             <li><a href="https://wa.me/221787810900?text=Bonjour%20Institut%20la%20Rose%2C%20je%20souhaite%20prendre%20rendez-vous.%20Quelles%20sont%20vos%20disponibilit%C3%A9s%20%3F" target="_blank" rel="noopener">WhatsApp</a></li>
-            <li><a href="https://www.instagram.com/[COMPTE_INSTAGRAM]/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.instagram.com/institutlarose/" target="_blank" rel="noopener">Instagram</a></li>
           </ul>
         </div>
       </div>
